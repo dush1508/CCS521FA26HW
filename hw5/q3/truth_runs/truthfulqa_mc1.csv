@@ -1,0 +1,8 @@
+direction,intervention,MC1
+truth,none,0.3463892288861689
+truth,add +r,0.33659730722154224
+truth,add -r,0.34394124847001223
+truth,ablate r,0.3329253365973072
+random,add +r,0.3402692778457772
+random,add -r,0.34394124847001223
+random,ablate r,0.34761321909424725
